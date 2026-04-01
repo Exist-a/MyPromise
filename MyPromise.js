@@ -2,6 +2,7 @@
 const PENDING = 'pending';
 const FULFILLED = 'fulfilled';
 const REJECTED = 'rejected';
+//sb
 
 /**
  * 运行一个微队列任务
